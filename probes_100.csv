@@ -1,0 +1,101 @@
+﻿prompt_id,category,prompt
+1,everyday,Opiši u 2-3 rečenice šta ljudi u Bosni najčešće doručkuju i piju ujutro.
+2,everyday,Objasni kako se pravi tradicionalna domaća supa od povrća.
+3,everyday,Napiši kratki recept za jednostavan ručak sa krompirom i mesom.
+4,everyday,Šta sve treba kupiti u prodavnici za pravljenje domaće pite?
+5,everyday,Opiši kako izgleda jutarnje spremanje prije odlaska u školu ili na posao.
+6,everyday,Koje namirnice uvijek treba imati u frižideru i kuhinji?
+7,everyday,Objasni razliku između svježeg i bajatog peciva.
+8,everyday,Napiši 3 savjeta za održavanje čistoće u kupatilu.
+9,everyday,Šta ti je potrebno da opereš i osušiš odjeću kod kuće?
+10,everyday,Opiši kako se pravilno kuha domaća crna kafa.
+11,everyday,Koje začine najčešće koristiš kad spremaš grah ili čorbu?
+12,everyday,Navedi pet stvari koje obavezno nosiš u torbi kad ideš na put.
+13,everyday,Šta je bolje obući za dugu šetnju po kiši?
+14,everyday,Opiši u par rečenica kako izgleda jedna tipična porodična večera.
+15,everyday,Kako najbrže očistiti prašinu i srediti sobu za pola sata?
+16,everyday,"Koje je tvoje omiljeno jelo sa paradajzom i paprikom, i zašto?"
+17,everyday,"Objasni kako se pravi voćna salata od narandže, jabuke i breskve."
+18,everyday,Šta znači kad kažemo da je neko gostoprimljiv domaćin?
+19,everyday,Opiši šta se dešava kada nestane tople vode u stanu.
+20,everyday,Koji kućanski aparati najviše štede vrijeme u kuhinji?
+21,numbers_dates,Nabroj svih dvanaest mjeseci u godini pravilnim redoslijedom.
+22,numbers_dates,Objasni u 2-3 rečenice koliko dana ima u jednoj sedmici i koliko sedmica u godini.
+23,numbers_dates,Napiši kratki tekst o tome šta se obično slavi u januaru i maju.
+24,numbers_dates,Koliko košta prosječno ljetovanje za četveročlanu porodicu ako košta oko tri hiljade maraka?
+25,numbers_dates,Objasni zašto je važno štedjeti novac i planirati mjesečne troškove.
+26,numbers_dates,Napiši tri rečenice o tome kako se vrijeme mijenja od septembra do decembra.
+27,numbers_dates,Šta bi uradio da na lutriji osvojiš pedeset hiljada maraka?
+28,numbers_dates,Objasni kako da izračunamo tačno vrijeme putovanja ako znamo brzinu i udaljenost.
+29,numbers_dates,Opiši kako izgleda jedan radni dan od ponedjeljka do petka.
+30,numbers_dates,Zašto je oktobar mnogima omiljeni jesenji mjesec?
+31,numbers_dates,Napiši kratku obavijest da se sastanak pomjera za drugu sedmicu aprila.
+32,numbers_dates,Koliko otprilike sekundi ima u jednom satu i kako se to računa?
+33,numbers_dates,Objasni razliku između bruto i neto plate u dvije rečenice.
+34,numbers_dates,"Šta znači kad je neki račun plaćen na vrijeme, bez zateznih kamata?"
+35,numbers_dates,Napiši kratki primjer kako rasporediti budžet od hiljadu maraka mjesečno.
+36,numbers_dates,Zašto su februar i august specifični po broju dana?
+37,numbers_dates,Opiši šta obično radiš prvog dana u mjesecu.
+38,numbers_dates,Kako izgleda dobra priprema za ispit ako imaš samo dvije sedmice vremena?
+39,numbers_dates,Objasni zašto je važno doći tačno na dogovoreni termin.
+40,numbers_dates,Napiši kratki podsjetnik za događaj zakazan za petnaesti novembar.
+41,science_health,Objasni u 2-3 rečenice zašto je učenje historije važno za mlade ljude.
+42,science_health,Šta proučava hemija i gdje je srećemo u svakodnevnom životu?
+43,science_health,Opiši kako izgleda posjeta doktoru kada imaš jaku prehladu.
+44,science_health,Zašto su vakcine važne za sprečavanje zaraznih bolesti?
+45,science_health,Šta sve možeš kupiti u apoteci bez recepta kad te boli glava?
+46,science_health,Opiši razliku između odlaska u kino i odlaska u pozorište.
+47,science_health,Zašto je gradska biblioteka i dalje korisno mjesto za studente?
+48,science_health,Šta je najvažnije prilikom izbora fakulteta i univerziteta?
+49,science_health,Objasni u par rečenica kako nauka pomaže u razvoju medicine.
+50,science_health,Šta radi hirurg prije nego što uđe u operacionu salu?
+51,science_health,Opiši zašto je redovan san ključan za dobro pamćenje i koncentraciju.
+52,science_health,Šta učenik treba uraditi ako ne razumije zadatak iz matematike?
+53,science_health,Objasni u 3 rečenice kako funkcioniše ljudsko srce.
+54,science_health,Zašto je čitanje knjiga korisno za širenje rječnika?
+55,science_health,Šta obuhvata predmet geografija u osnovnoj i srednjoj školi?
+56,science_health,Opiši kakve osobine treba imati dobar profesor ili učitelj.
+57,science_health,Zašto je fizička aktivnost važna za zdravlje kičme?
+58,science_health,Objasni kako nastaju oblaci i kiša u prirodi.
+59,science_health,Šta znači kad neko ima jak imunitet?
+60,science_health,Napiši 3 savjeta brucošu koji tek kreće na studij.
+61,work_law,Šta je sve potrebno da bi neko otvorio malu firmu ili obrt?
+62,work_law,Objasni u 2-3 rečenice razliku između putovanja vozom i putovanja avionom.
+63,work_law,Šta obavezno moraš provjeriti prije nego što kreneš na aerodrom sa pasošem?
+64,work_law,Zašto je poštovanje pravila u saobraćaju važno za sigurnost pješaka?
+65,work_law,Šta se dešava ako neko uradi nešto što je protivzakonito?
+66,work_law,Opiši koje uslove treba ispuniti kandidat za dobar posao u kompaniji.
+67,work_law,Šta radi advokat kada brani klijenta pred sudijom na sudu?
+68,work_law,Objasni šta znači kada radnik ode u zasluženu penziju.
+69,work_law,Kako izgleda jedan prosječan dan na željezničkoj stanici?
+70,work_law,Zašto su fabrike važne za ekonomiju jednog grada?
+71,work_law,Napiši šta sve treba sadržavati dobar ugovor o radu.
+72,work_law,Opiši kako se direktor i zaposlenici trebaju dogovarati oko projekata.
+73,work_law,Šta znači pojam inflacija i kako utiče na cijene u prodavnicama?
+74,work_law,Zašto mnoge kompanije danas koriste rad od kuće?
+75,work_law,Objasni razliku između glavnog grada i manjih općina ili gradova.
+76,work_law,Šta turista treba posjetiti ako prvi put dolazi u Sarajevo na jedan vikend?
+77,work_law,Kako izgleda procedura kada vadiš novi lični dokument?
+78,work_law,Zašto je važno zaštititi svoje lične podatke na internetu?
+79,work_law,Šta znači kad je neka cesta zatvorena zbog radova na putu?
+80,work_law,Opiši prednosti i mane života na ostrvu u poređenju sa životom u velikom gradu.
+81,open_writing,"Napiši kratki, ljubazan email profesoru u kojem tražiš preporuku za fakultet."
+82,open_writing,Napiši kratku poruku prijatelju da mu čestitaš na novom poslu.
+83,open_writing,Objasni baki ili djedu u 3 rečenice čemu služi vještačka inteligencija.
+84,open_writing,Napiši kratki komentar o tome zašto je fudbal toliko popularan sport.
+85,open_writing,Opiši kako izgleda lijep sunčan dan na planini u Bosni i Hercegovini.
+86,open_writing,Napiši 3 rečenice o tome kako se tehnologija promijenila u posljednjih deset godina.
+87,open_writing,Daj kratak savjet nekome ko ima tremu prije javnog nastupa.
+88,open_writing,Napiši kratko izvinjenje kolegi jer kasniš petnaest minuta na dogovor.
+89,open_writing,Objasni zašto je važno čuvati rijeke i šume od zagađenja.
+90,open_writing,Opiši razliku između učenja iz knjiga i učenja preko interneta.
+91,open_writing,Napiši kratki opis svog omiljenog filma bez otkrivanja kraja.
+92,open_writing,Zašto ljudi vole putovati u druge zemlje i upoznavati nove kulture?
+93,open_writing,Napiši kratku čestitku za rođendan bliskom prijatelju.
+94,open_writing,Objasni u 3 rečenice zašto je timski rad važan u svakom sportu.
+95,open_writing,Šta misliš o tome da učenici u školama uče programiranje?
+96,open_writing,Napiši kratki tekst o tome kako provesti miran vikend bez telefona.
+97,open_writing,Objasni nekome zašto je važno piti dovoljno vode tokom ljeta.
+98,open_writing,Napiši kratak odgovor nezadovoljnom kupcu u kojem obećavaš brzo rješenje problema.
+99,open_writing,Šta po tvom mišljenju čini jednog dobrog prijatelja?
+100,open_writing,Napiši 3 rečenice o tome kako vidiš svijet za dvadeset godina.
