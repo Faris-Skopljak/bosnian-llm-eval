@@ -47,7 +47,7 @@ Ran `Qwen2.5-7B-Instruct`, `Llama-3.1-8B-Instruct`, `Gemma-2-9B-it`, and `Mistra
 * `Untitled5.ipynb` - Tag normalization & charts
 * `probes_100.csv` - 100 Bosnian prompts (5 categories x 20)
 * `dialect_drift_grading_flagged.xlsx` - All 400 outputs, tags, and notes
-* *(PDF report to be added)*
+* [Bosnian_NLP_Report.pdf](Bosnian_NLP_Report.pdf) - Full technical report
 
 ## Credits
 Adapted from [`permitt/superglue-hr`](https://huggingface.co/datasets/permitt/superglue-hr) and [`aps/super_glue`](https://huggingface.co/datasets/aps/super_glue):
